@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>영화 목록 — NEURAL.FRAME</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .filter-bar { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+    .filter-btn {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 8px 20px;
+      border: 1px solid var(--border-c);
+      background: transparent;
+      color: var(--muted);
+      border-radius: 2px;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    .filter-btn:hover, .filter-btn.active { border-color: var(--cyan); color: var(--cyan); }
+    .films-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 28px; }
+    .film-item { display: none; }
+    .film-item.visible { display: block; }
+    .film-detail-row { display: flex; gap: 24px; align-items: center; margin-top: 12px; color: var(--muted); font-size: 0.8rem; }
+    .film-detail-row span { display: flex; align-items: center; gap: 4px; }
+    .progress-label { font-size: 0.72rem; color: var(--muted); margin-bottom: 4px; font-family: 'Orbitron', sans-serif; letter-spacing: 0.08em; }
+    .progress-bar-wrap { height: 4px; background: rgba(255,255,255,0.06); border-radius: 2px; overflow: hidden; margin-bottom: 16px; }
+    .progress-bar { height: 100%; background: linear-gradient(90deg, var(--pink), var(--purple)); border-radius: 2px; }
+    .section-divider { margin: 60px 0 40px; }
+    .section-divider-line { display: flex; align-items: center; gap: 20px; }
+    .section-divider-line::before, .section-divider-line::after { content: ''; flex: 1; height: 1px; background: var(--border-c); }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">NEURAL<span>.</span>FRAME</a>
+  <ul class="nav-links">
+    <li><a href="index.html">홈</a></li>
+    <li><a href="films.html">영화</a></li>
+    <li><a href="vote.html">인기투표</a></li>
+    <li><a href="apply-actor.html">배우 지원</a></li>
+    <li><a href="apply-director.html">감독 지원</a></li>
+  </ul>
+  <a href="apply-actor.html" class="nav-cta">지원하기</a>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- ─── PAGE HERO ─── -->
+<section class="page-hero">
+  <div class="container">
+    <p class="hero-eyebrow" style="justify-content:center; margin-bottom:16px;">PRODUCTIONS</p>
+    <h1 class="page-hero-title fade-up"><span class="accent-pink">NEURAL.FRAME</span> 영화 목록</h1>
+    <p class="page-hero-sub fade-up delay-1">제작 중, 개봉 예정, 완성된 AI 단편영화를 모두 확인하세요</p>
+  </div>
+</section>
+
+<div class="neon-line"></div>
+
+<!-- ─── FILMS ─── -->
+<section class="py-section">
+  <div class="container">
+
+    <!-- Filter -->
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">전체</button>
+      <button class="filter-btn" data-filter="production">제작 중</button>
+      <button class="filter-btn" data-filter="upcoming">개봉 예정</button>
+      <button class="filter-btn" data-filter="completed">완성</button>
+    </div>
+
+    <!-- Films list -->
+    <div class="films-list" id="filmsGrid">
+
+      <!-- 제작 중 -->
+      <div class="film-item visible" data-status="production">
+        <div class="card card-pink">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-production">제작 중</span></div>
+            <div class="film-title">NEON PROTOCOL</div>
+            <div class="progress-label">제작 진행률 72%</div>
+            <div class="progress-bar-wrap"><div class="progress-bar" style="width:72%"></div></div>
+            <div class="film-desc">AI 탐정 ARIA.EX가 거대 기업의 음모를 파헤치는 사이버펑크 스릴러. 미래 도시 네온 서울을 배경으로 진행됩니다.</div>
+            <div class="film-detail-row"><span>⏱ 16분</span><span>🎭 ARIA.EX</span><span>📅 2025 Q3</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">스릴러</span><span class="film-tag">사이버펑크</span><span class="film-tag">액션</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-item visible" data-status="production">
+        <div class="card card-pink">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-production">제작 중</span></div>
+            <div class="film-title">CHROME HEART</div>
+            <div class="progress-label">제작 진행률 41%</div>
+            <div class="progress-bar-wrap"><div class="progress-bar" style="width:41%"></div></div>
+            <div class="film-desc">인간과 AI의 경계가 무너진 세계에서 피어나는 로맨스. NOVA.KAI와 신규 배우의 감성적인 케미가 기대됩니다.</div>
+            <div class="film-detail-row"><span>⏱ 18분</span><span>🎭 NOVA.KAI</span><span>📅 2025 Q4</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">로맨스</span><span class="film-tag">SF</span><span class="film-tag">드라마</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-item visible" data-status="production">
+        <div class="card card-pink">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-production">제작 중</span></div>
+            <div class="film-title">DEAD PIXEL</div>
+            <div class="progress-label">제작 진행률 18%</div>
+            <div class="progress-bar-wrap"><div class="progress-bar" style="width:18%"></div></div>
+            <div class="film-desc">디지털 공간 속에서 자신이 가상인지 실재인지 의심하게 되는 AI의 심리 서스펜스.</div>
+            <div class="film-detail-row"><span>⏱ 22분</span><span>🎭 ZERO.X</span><span>📅 2026 Q1</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">심리</span><span class="film-tag">서스펜스</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-item visible" data-status="production">
+        <div class="card card-pink">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-production">제작 중</span></div>
+            <div class="film-title">SIGNAL LOST</div>
+            <div class="progress-label">제작 진행률 5%</div>
+            <div class="progress-bar-wrap"><div class="progress-bar" style="width:5%"></div></div>
+            <div class="film-desc">지구 궤도 밖 우주 정거장에서 혼자 깨어난 AI의 생존 이야기. 감독 공개 모집 중.</div>
+            <div class="film-detail-row"><span>⏱ 미정</span><span>🎭 TBD</span><span>📅 2026</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">SF</span><span class="film-tag">서바이벌</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 개봉 예정 -->
+      <div class="film-item visible" data-status="upcoming">
+        <div class="card">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-upcoming">개봉 예정</span></div>
+            <div class="film-title">GHOST SIGNAL</div>
+            <div class="film-desc">사라진 AI 인플루언서의 마지막 영상을 추적하는 미스터리 호러. ZERO.X의 역대 최고 연기라는 평.</div>
+            <div class="film-detail-row"><span>⏱ 20분</span><span>🎭 ZERO.X</span><span>📅 2025.08</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">미스터리</span><span class="film-tag">호러</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-item visible" data-status="upcoming">
+        <div class="card">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-upcoming">개봉 예정</span></div>
+            <div class="film-title">HYPERREAL</div>
+            <div class="film-desc">현실보다 더 생생한 AI 생성 세계에 빠진 인간을 다룬 역발상 SF. 팬 투표로 선발된 배우 3인 출연.</div>
+            <div class="film-detail-row"><span>⏱ 14분</span><span>🎭 팬 선발 배우</span><span>📅 2025.09</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">SF</span><span class="film-tag">철학</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 완성 -->
+      <div class="film-item visible" data-status="completed">
+        <div class="card">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-completed">완성</span></div>
+            <div class="film-title">SYNTHETIC DREAMS</div>
+            <div class="film-desc">기억을 잃은 AI가 자신의 정체성을 찾아가는 감성 SF. 인스타 조회수 500만 돌파, NEURAL.FRAME의 대표작.</div>
+            <div class="film-detail-row"><span>⏱ 12분</span><span>🎭 ARIA.EX</span><span>👁 500만+</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">SF</span><span class="film-tag">드라마</span><span class="film-tag">감성</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-item visible" data-status="completed">
+        <div class="card">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-completed">완성</span></div>
+            <div class="film-title">OVERLOAD</div>
+            <div class="film-desc">정보 과부하로 폭주하기 직전의 AI가 선택하는 마지막 0.1초. 영화제 단편 부문 수상작.</div>
+            <div class="film-detail-row"><span>⏱ 8분</span><span>🎭 NOVA.KAI</span><span>👁 220만+</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">액션</span><span class="film-tag">실험적</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-item visible" data-status="completed">
+        <div class="card">
+          <div class="film-thumb-placeholder"><span class="film-icon">▶</span></div>
+          <div class="film-info">
+            <div class="film-meta"><span class="badge badge-completed">완성</span></div>
+            <div class="film-title">FIRST LIGHT</div>
+            <div class="film-desc">NEURAL.FRAME의 첫 번째 작품. 처음 눈을 뜬 AI의 세상을 향한 시선을 담았습니다.</div>
+            <div class="film-detail-row"><span>⏱ 6분</span><span>🎭 ZERO.X</span><span>👁 90만+</span></div>
+            <div class="film-tags" style="margin-top:12px;"><span class="film-tag">SF</span><span class="film-tag">단편</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /films-list -->
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+<section class="cta-banner" style="padding:60px 0;">
+  <div class="container">
+    <div class="cta-banner-inner text-center reveal">
+      <h2 style="margin-bottom:12px;">다음 영화의 <span class="accent-cyan">배우</span>가 되세요</h2>
+      <p style="color:var(--muted); font-family:'Noto Sans KR'; margin-bottom:28px;">인기투표에서 선발된 지원자는 실제 NEURAL.FRAME 영화에 출연합니다.</p>
+      <div class="cta-btns">
+        <a href="apply-actor.html" class="btn btn-cyan">배우 지원하기</a>
+        <a href="vote.html" class="btn btn-purple">인기투표 참여</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 NEURAL.FRAME. ALL RIGHTS RESERVED.</span>
+      <div class="footer-sns">
+        <a href="#">IG</a><a href="#">YT</a><a href="#">TK</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Filter functionality
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const filmItems  = document.querySelectorAll('.film-item');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      filmItems.forEach(item => {
+        const match = filter === 'all' || item.dataset.status === filter;
+        item.classList.toggle('visible', match);
+        item.style.display = match ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

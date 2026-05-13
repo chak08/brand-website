@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>인기투표 — NEURAL.FRAME</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .vote-intro {
+      background: rgba(157,0,255,0.06);
+      border: 1px solid rgba(157,0,255,0.2);
+      border-radius: 4px;
+      padding: 28px 32px;
+      margin-bottom: 48px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .vote-intro-icon { font-size: 2rem; flex-shrink: 0; }
+    .vote-intro-title { font-family: 'Orbitron', sans-serif; font-size: 0.9rem; font-weight: 700; color: var(--purple); margin-bottom: 6px; }
+    .vote-intro-desc { font-family: 'Noto Sans KR', sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+    .vote-section-title { font-family: 'Orbitron', sans-serif; font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
+    .vote-section-title::after { content: ''; flex: 1; height: 1px; background: var(--border-c); }
+    .deadline-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      padding: 6px 16px;
+      border: 1px solid rgba(255,230,0,0.3);
+      color: var(--gold);
+      border-radius: 2px;
+      margin-bottom: 40px;
+    }
+    .vote-film-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 2px 10px;
+      background: rgba(0,245,255,0.1);
+      border: 1px solid rgba(0,245,255,0.3);
+      color: var(--cyan);
+      border-radius: 20px;
+      margin-bottom: 8px;
+      font-family: 'Rajdhani';
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">NEURAL<span>.</span>FRAME</a>
+  <ul class="nav-links">
+    <li><a href="index.html">홈</a></li>
+    <li><a href="films.html">영화</a></li>
+    <li><a href="vote.html">인기투표</a></li>
+    <li><a href="apply-actor.html">배우 지원</a></li>
+    <li><a href="apply-director.html">감독 지원</a></li>
+  </ul>
+  <a href="apply-actor.html" class="nav-cta">지원하기</a>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <p class="hero-eyebrow" style="justify-content:center; margin-bottom:16px;">POPULARITY VOTE</p>
+    <h1 class="page-hero-title fade-up">AI 영화 배우 <span class="accent-purple">인기투표</span></h1>
+    <p class="page-hero-sub fade-up delay-1">투표로 선발된 지원자는 NEURAL.FRAME 영화에 실제 출연합니다</p>
+  </div>
+</section>
+
+<div class="neon-line"></div>
+
+<section class="py-section">
+  <div class="container">
+
+    <!-- 안내 -->
+    <div class="vote-intro reveal">
+      <div class="vote-intro-icon">◈</div>
+      <div>
+        <div class="vote-intro-title">투표 안내</div>
+        <div class="vote-intro-desc">
+          각 영화 별 후보 중 <strong style="color:var(--text)">1위 득표자</strong>는 해당 작품의 배우로 최종 선정됩니다.<br>
+          1인 1표, 한 번 투표하면 변경이 불가합니다. 공정한 투표 부탁드립니다.
+        </div>
+      </div>
+    </div>
+
+    <div class="deadline-badge reveal">⏰ 투표 마감 : 2025.09.30</div>
+
+    <!-- NEON PROTOCOL 후보 -->
+    <div class="vote-section-title reveal">NEON PROTOCOL — 조연 배우 선발</div>
+    <div class="vote-grid" style="margin-bottom:60px;">
+
+      <div class="vote-card reveal">
+        <div class="vote-avatar-placeholder">👤</div>
+        <div class="vote-info">
+          <div class="vote-film-badge">NEON PROTOCOL</div>
+          <div class="vote-name">KIM SORA</div>
+          <div class="vote-role">24세 · 대학생 모델</div>
+          <div class="vote-bar-wrap"><div class="vote-bar" style="width:0%"></div></div>
+          <div class="vote-count">0 VOTES</div>
+          <button class="vote-btn" data-id="v1" data-base="1420"><span>투표하기</span></button>
+        </div>
+      </div>
+
+      <div class="vote-card reveal delay-1">
+        <div class="vote-avatar-placeholder">👤</div>
+        <div class="vote-info">
+          <div class="vote-film-badge">NEON PROTOCOL</div>
+          <div class="vote-name">PARK JIYEON</div>
+          <div class="vote-role">26세 · 인플루언서</div>
+          <div class="vote-bar-wrap"><div class="vote-bar" style="width:0%"></div></div>
+          <div class="vote-count">0 VOTES</div>
+          <button class="vote-btn" data-id="v2" data-base="2180"><span>투표하기</span></button>
+        </div>
+      </div>
+
+      <div class="vote-card reveal delay-2">
+        <div class="vote-avatar-placeholder">👤</div>
+        <div class="vote-info">
+          <div class="vote-film-badge">NEON PROTOCOL</div>
+          <div class="vote-name">LEE MINJI</div>
+          <div class="vote-role">22세 · 유튜버</div>
+          <div class="vote-bar-wrap"><div class="vote-bar" style="width:0%"></div></div>
+          <div class="vote-count">0 VOTES</div>
+          <button class="vote-btn" data-id="v3" data-base="980"><span>투표하기</span></button>
+        </div>
+      </div>
+
+      <div class="vote-card reveal delay-3">
+        <div class="vote-avatar-placeholder">👤</div>
+        <div class="vote-info">
+          <div class="vote-film-badge">NEON PROTOCOL</div>
+          <div class="vote-name">CHOI YUBIN</div>
+          <div class="vote-role">28세 · 댄서</div>
+          <div class="vote-bar-wrap"><div class="vote-bar" style="width:0%"></div></div>
+          <div class="vote-count">0 VOTES</div>
+          <button class="vote-btn" data-id="v4" data-base="1750"><span>투표하기</span></button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CHROME HEART 후보 -->
+    <div class="vote-section-title reveal">CHROME HEART — 주연 배우 선발</div>
+    <div class="vote-grid">
+
+      <div class="vote-card reveal">
+        <div class="vote-avatar-placeholder">👤</div>
+        <div class="vote-info">
+          <div class="vote-film-badge">CHROME HEART</div>
+          <div class="vote-name">JUNG HYERIN</div>
+          <div class="vote-role">25세 · 사진작가</div>
+          <div class="vote-bar-wrap"><div class="vote-bar" style="width:0%"></div></div>
+          <div class="vote-count">0 VOTES</div>
+          <button class="vote-btn" data-id="v5" data-base="2300"><span>투표하기</span></button>
+        </div>
+      </div>
+
+      <div class="vote-card reveal delay-1">
+        <div class="vote-avatar-placeholder">👤</div>
+        <div class="vote-info">
+          <div class="vote-film-badge">CHROME HEART</div>
+          <div class="vote-name">OH SEYEON</div>
+          <div class="vote-role">23세 · 뮤지션</div>
+          <div class="vote-bar-wrap"><div class="vote-bar" style="width:0%"></div></div>
+          <div class="vote-count">0 VOTES</div>
+          <button class="vote-btn" data-id="v6" data-base="1890"><span>투표하기</span></button>
+        </div>
+      </div>
+
+      <div class="vote-card reveal delay-2">
+        <div class="vote-avatar-placeholder">👤</div>
+        <div class="vote-info">
+          <div class="vote-film-badge">CHROME HEART</div>
+          <div class="vote-name">HAN JIWOO</div>
+          <div class="vote-role">27세 · 패션 모델</div>
+          <div class="vote-bar-wrap"><div class="vote-bar" style="width:0%"></div></div>
+          <div class="vote-count">0 VOTES</div>
+          <button class="vote-btn" data-id="v7" data-base="2650"><span>투표하기</span></button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="neon-line"></div>
+<section style="padding:60px 0; text-align:center;">
+  <div class="container reveal">
+    <h2 class="section-title" style="margin-bottom:12px;">아직 <span class="accent-pink">지원</span>하지 않으셨나요?</h2>
+    <p style="color:var(--muted); font-family:'Noto Sans KR'; margin-bottom:28px;">지금 지원하면 다음 라운드 투표에 참여할 수 있습니다.</p>
+    <a href="apply-actor.html" class="btn btn-pink btn-lg">배우 지원하기</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 NEURAL.FRAME. ALL RIGHTS RESERVED.</span>
+      <div class="footer-sns"><a href="#">IG</a><a href="#">YT</a><a href="#">TK</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

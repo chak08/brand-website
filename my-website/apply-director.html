@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>감독 지원 — NEURAL.FRAME</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .apply-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.8fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .info-card {
+      background: var(--card);
+      border: 1px solid var(--border-p);
+      border-radius: 4px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .info-card-title {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin-bottom: 14px;
+    }
+    .info-card ul li {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .info-card ul li::before { content: '▸'; color: var(--pink); flex-shrink: 0; }
+    .perk-item {
+      display: flex;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    .perk-icon { width:36px; height:36px; flex-shrink:0; border:1px solid rgba(255,0,128,0.3); border-radius:2px; display:flex; align-items:center; justify-content:center; font-size:1rem; }
+    .perk-text { font-family:'Noto Sans KR'; font-size:0.88rem; color:var(--muted); line-height:1.6; }
+    .perk-text strong { color:var(--text); display:block; margin-bottom:2px; }
+    @media(max-width:900px){ .apply-layout { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">NEURAL<span>.</span>FRAME</a>
+  <ul class="nav-links">
+    <li><a href="index.html">홈</a></li>
+    <li><a href="films.html">영화</a></li>
+    <li><a href="vote.html">인기투표</a></li>
+    <li><a href="apply-actor.html">배우 지원</a></li>
+    <li><a href="apply-director.html">감독 지원</a></li>
+  </ul>
+  <a href="apply-actor.html" class="nav-cta">지원하기</a>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <p class="hero-eyebrow" style="justify-content:center; margin-bottom:16px;">DIRECTOR APPLICATION</p>
+    <h1 class="page-hero-title fade-up">AI 영화 <span class="accent-pink">감독 지원</span></h1>
+    <p class="page-hero-sub fade-up delay-1">당신의 연출 비전으로 NEURAL.FRAME의 다음 작품을 이끌어주세요</p>
+  </div>
+</section>
+
+<div class="neon-line"></div>
+
+<section class="form-section">
+  <div class="container">
+    <div class="apply-layout">
+
+      <!-- 사이드 -->
+      <div>
+        <div class="info-card reveal">
+          <div class="info-card-title">지원 조건</div>
+          <ul>
+            <li>영상 제작 경험자 (경력 무관)</li>
+            <li>AI 영상 툴 활용 경험 우대</li>
+            <li>포트폴리오 링크 필수 제출</li>
+            <li>SF / 사이버펑크 장르 선호자</li>
+            <li>협업 가능한 소통 능력</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal delay-1">
+          <div class="info-card-title">감독으로 얻는 것들</div>
+          <div class="perk-item">
+            <div class="perk-icon">◈</div>
+            <div class="perk-text"><strong>크레딧 등재</strong>완성된 영화에 정식 감독으로 이름이 올라갑니다.</div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-icon">◉</div>
+            <div class="perk-text"><strong>AI 제작 툴 지원</strong>AI 영상 생성 도구 및 제작 환경을 스튜디오가 지원합니다.</div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-icon">◇</div>
+            <div class="perk-text"><strong>인스타 노출</strong>완성 영화는 NEURAL.FRAME 공식 계정(12만+ 팔로워)에 게시됩니다.</div>
+          </div>
+          <div class="perk-item" style="border:none;">
+            <div class="perk-icon">▷</div>
+            <div class="perk-text"><strong>제작비 지원</strong>선발된 감독에게는 소정의 제작 지원금이 제공됩니다.</div>
+          </div>
+        </div>
+
+        <div class="info-card reveal delay-2" style="border-color:rgba(0,245,255,0.15);">
+          <div class="info-card-title" style="color:var(--cyan);">현재 감독 모집 중</div>
+          <ul>
+            <li>SIGNAL LOST — SF 서바이벌 (장편 준비)</li>
+            <li>차기 미정 작품 — 장르 자유 제안 가능</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 폼 -->
+      <div>
+        <form class="form-wrap cyber-form reveal" style="border-color:var(--border-p);">
+          <h3 style="font-family:'Orbitron'; font-size:1rem; margin-bottom:28px; color:var(--pink); letter-spacing:0.1em;">감독 지원서</h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" style="color:var(--pink);">이름</label>
+              <input type="text" class="form-input" placeholder="홍길동" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" style="color:var(--pink);">나이</label>
+              <input type="number" class="form-input" placeholder="28" min="18" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" style="color:var(--pink);">이메일</label>
+            <input type="email" class="form-input" placeholder="director@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" style="color:var(--pink);">연락처</label>
+            <input type="tel" class="form-input" placeholder="010-0000-0000" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" style="color:var(--pink);">영상 제작 경력</label>
+            <select class="form-select form-input" required>
+              <option value="" disabled selected>경력을 선택하세요</option>
+              <option>없음 (첫 도전)</option>
+              <option>1년 미만</option>
+              <option>1~3년</option>
+              <option>3~5년</option>
+              <option>5년 이상</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" style="color:var(--pink);">지원 작품</label>
+            <select class="form-select form-input" required>
+              <option value="" disabled selected>작품을 선택하세요</option>
+              <option>SIGNAL LOST</option>
+              <option>차기 미정 작품 (자체 기획안 제출)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" style="color:var(--pink);">포트폴리오 / 작업물 링크</label>
+            <input type="url" class="form-input" placeholder="https://youtube.com/ 또는 구글 드라이브 링크" required />
+            <div class="form-hint">유튜브, Vimeo, 인스타그램 릴스, 구글 드라이브 등 어떤 형식이든 가능합니다</div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" style="color:var(--pink);">AI 툴 사용 경험</label>
+            <input type="text" class="form-input" placeholder="예: Runway, Sora, Kling, Pika 등" />
+            <div class="form-hint">사용해 본 AI 영상 생성 툴을 작성해 주세요 (없으면 빈칸)</div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" style="color:var(--pink);">연출 비전 / 기획 의도</label>
+            <textarea class="form-textarea" style="min-height:160px;" placeholder="지원 작품에 대해 어떤 방향으로 연출하고 싶은지 설명해 주세요. 자체 기획안이 있다면 장르, 줄거리, 주요 비주얼 컨셉을 포함해 주세요. (최대 1000자)" maxlength="1000" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" style="color:var(--pink);">참고 작품 / 레퍼런스</label>
+            <textarea class="form-textarea" style="min-height:80px;" placeholder="영향받은 영화, 감독, 또는 비주얼 레퍼런스를 자유롭게 작성해 주세요."></textarea>
+          </div>
+
+          <div style="margin-bottom:20px; font-size:0.82rem; color:var(--muted); font-family:'Noto Sans KR'; line-height:1.7; padding:16px; border:1px solid var(--border-p); border-radius:2px;">
+            제출된 기획 내용은 NEURAL.FRAME 선발 과정에만 활용되며, 미선발 시 외부에 공개되지 않습니다.
+          </div>
+
+          <button type="submit" class="form-submit" style="border-color:var(--pink);"><span>감독 지원서 제출 →</span></button>
+        </form>
+
+        <div class="success-banner" style="border-color:rgba(255,0,128,0.2); background:rgba(255,0,128,0.05);">
+          <div class="success-icon">◈</div>
+          <div class="success-title" style="color:var(--pink);">지원서가 접수되었습니다!</div>
+          <div class="success-msg">
+            제출해 주신 포트폴리오와 기획안을 검토한 후<br>
+            2주 이내에 이메일로 결과를 안내드립니다.
+          </div>
+          <br>
+          <a href="films.html" class="btn btn-pink" style="margin-top:16px;">영화 목록 보기</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 NEURAL.FRAME. ALL RIGHTS RESERVED.</span>
+      <div class="footer-sns"><a href="#">IG</a><a href="#">YT</a><a href="#">TK</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

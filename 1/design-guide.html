@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PETHROOM Design Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+    <link rel="stylesheet" href="design-guide.css">
+</head>
+<body>
+    <!-- 사이드 네비 -->
+    <aside class="sidebar">
+        <div class="sidebar-inner">
+            <div class="sidebar-brand">
+                <p class="sidebar-eyebrow">PETHROOM</p>
+                <h1 class="sidebar-title">Design<br>Guide</h1>
+                <p class="sidebar-meta">v1.0 · 2026.05.12</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#brand">01 / Brand</a>
+                <a href="#color">02 / Color</a>
+                <a href="#typography">03 / Typography</a>
+                <a href="#spacing">04 / Spacing</a>
+                <a href="#grid">05 / Grid</a>
+                <a href="#button">06 / Button</a>
+                <a href="#badge">07 / Badge</a>
+                <a href="#card">08 / Product Card</a>
+                <a href="#section">09 / Section</a>
+                <a href="#motion">10 / Motion</a>
+                <a href="#do-dont">11 / Do & Don't</a>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <!-- 표지 -->
+        <section class="cover">
+            <p class="cover-eyebrow">DESIGN GUIDE — 2026</p>
+            <h2 class="cover-title">A Premium<br>Pet Lifestyle<br><span class="cover-accent">Design System</span></h2>
+            <p class="cover-lead">무채색 + 베이지 + 단 하나의 강조색으로<br>따뜻하고 절제된 프리미엄 무드를 만든다.</p>
+            <div class="cover-meta">
+                <div><span>레퍼런스</span><strong>pethroom.com</strong></div>
+                <div><span>핵심 키워드</span><strong>Minimal · Warm · Premium</strong></div>
+                <div><span>적용 범위</span><strong>Web · Mobile · Catalog</strong></div>
+            </div>
+        </section>
+
+        <!-- 01 Brand -->
+        <section class="block" id="brand">
+            <header class="block-head">
+                <span class="block-no">01</span>
+                <h2 class="block-title">Brand Tone & Manner</h2>
+                <p class="block-sub">브랜드의 무드와 목소리를 정의합니다.</p>
+            </header>
+            <div class="brand-grid">
+                <div class="brand-card">
+                    <p class="brand-key">Positioning</p>
+                    <p class="brand-val">프리미엄 반려동물<br>라이프스타일 브랜드</p>
+                </div>
+                <div class="brand-card">
+                    <p class="brand-key">Mood</p>
+                    <p class="brand-val">Clean · Warm<br>Premium · Minimal</p>
+                </div>
+                <div class="brand-card">
+                    <p class="brand-key">Voice</p>
+                    <p class="brand-val">정중하고 절제된 톤<br>+ 영문 헤드라인</p>
+                </div>
+                <div class="brand-card">
+                    <p class="brand-key">Value</p>
+                    <p class="brand-val">휴먼그레이드<br>VIP 정기배송</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 Color -->
+        <section class="block" id="color">
+            <header class="block-head">
+                <span class="block-no">02</span>
+                <h2 class="block-title">Color System</h2>
+                <p class="block-sub">무채색과 베이지를 베이스로, 강조색은 최소화합니다.</p>
+            </header>
+
+            <h3 class="block-h3">Neutral</h3>
+            <div class="swatch-grid">
+                <div class="swatch"><div class="swatch-chip" style="background:#FFFFFF;border:1px solid #EDEDED"></div><p class="swatch-name">bg-base</p><p class="swatch-hex">#FFFFFF</p><p class="swatch-use">페이지 기본 배경</p></div>
+                <div class="swatch"><div class="swatch-chip" style="background:#F8F4EE"></div><p class="swatch-name">bg-cream</p><p class="swatch-hex">#F8F4EE</p><p class="swatch-use">섹션 구분, 카드 배경</p></div>
+                <div class="swatch"><div class="swatch-chip" style="background:#EDEDED"></div><p class="swatch-name">line</p><p class="swatch-hex">#EDEDED</p><p class="swatch-use">디바이더, 보더</p></div>
+                <div class="swatch"><div class="swatch-chip" style="background:#999999"></div><p class="swatch-name">ink-400</p><p class="swatch-hex">#999999</p><p class="swatch-use">캡션, 취소선 가격</p></div>
+                <div class="swatch"><div class="swatch-chip" style="background:#555555"></div><p class="swatch-name">ink-600</p><p class="swatch-hex">#555555</p><p class="swatch-use">설명 텍스트</p></div>
+                <div class="swatch"><div class="swatch-chip" style="background:#1A1A1A"></div><p class="swatch-name">ink-900</p><p class="swatch-hex">#1A1A1A</p><p class="swatch-use">메인 텍스트, 로고</p></div>
+            </div>
+
+            <h3 class="block-h3">Accent</h3>
+            <div class="swatch-grid">
+                <div class="swatch"><div class="swatch-chip" style="background:#FF6A1F"></div><p class="swatch-name">accent</p><p class="swatch-hex">#FF6A1F</p><p class="swatch-use">CTA, 할인율, 가격</p></div>
+                <div class="swatch"><div class="swatch-chip" style="background:#C9A36A"></div><p class="swatch-name">gold</p><p class="swatch-hex">#C9A36A</p><p class="swatch-use">VIP 라벨, 프리미엄</p></div>
+                <div class="swatch"><div class="swatch-chip" style="background:#E63946"></div><p class="swatch-name">sale</p><p class="swatch-hex">#E63946</p><p class="swatch-use">SALE 배지, 할인가</p></div>
+                <div class="swatch"><div class="swatch-chip" style="background:#3CB371"></div><p class="swatch-name">new</p><p class="swatch-hex">#3CB371</p><p class="swatch-use">NEW 배지</p></div>
+            </div>
+
+            <div class="color-note">
+                <p><strong>사용 비율 (60·30·10 규칙):</strong> 무채색 60% · 베이지 크림 30% · 강조색 10%</p>
+                <div class="ratio-bar">
+                    <span style="flex:60;background:#FFFFFF;border:1px solid #EDEDED">60</span>
+                    <span style="flex:30;background:#F8F4EE">30</span>
+                    <span style="flex:10;background:#FF6A1F;color:#fff">10</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 Typography -->
+        <section class="block" id="typography">
+            <header class="block-head">
+                <span class="block-no">03</span>
+                <h2 class="block-title">Typography</h2>
+                <p class="block-sub">영문 헤드라인 + 한글 부제의 2단 구조를 기본으로 합니다.</p>
+            </header>
+
+            <div class="font-card">
+                <p class="font-label">Korean</p>
+                <p class="font-name">Pretendard</p>
+                <p class="font-sample-ko">가나다라마바사 — 우리 아이의 행복</p>
+                <p class="font-weights">400 · 500 · 600 · 700 · 800</p>
+            </div>
+            <div class="font-card">
+                <p class="font-label">English</p>
+                <p class="font-name" style="font-family:'Montserrat',sans-serif">Montserrat</p>
+                <p class="font-sample-en">PETHROOM — Premium Pet Care</p>
+                <p class="font-weights">400 · 500 · 600 · 700 · 800</p>
+            </div>
+
+            <h3 class="block-h3">Type Scale</h3>
+            <div class="type-scale">
+                <div class="type-row"><span class="type-tag">Display</span><span class="type-meta">40 / 700 / -1%</span><p class="type-sample" style="font-size:40px;font-weight:700;letter-spacing:-0.01em">BEST SELLER</p></div>
+                <div class="type-row"><span class="type-tag">H1</span><span class="type-meta">28 / 700</span><p class="type-sample" style="font-size:28px;font-weight:700">섹션 타이틀</p></div>
+                <div class="type-row"><span class="type-tag">H2</span><span class="type-meta">18 / 600</span><p class="type-sample" style="font-size:18px;font-weight:600">프리미엄 연어 사료 2kg</p></div>
+                <div class="type-row"><span class="type-tag">Body</span><span class="type-meta">15 / 400 / 1.7</span><p class="type-sample" style="font-size:15px;line-height:1.7">건강한 한 끼를 위한 프리미엄 사료입니다. 100% 휴먼그레이드 원료만을 사용했습니다.</p></div>
+                <div class="type-row"><span class="type-tag">Caption</span><span class="type-meta">13 / 400</span><p class="type-sample" style="font-size:13px;color:#999">2,341개의 리뷰</p></div>
+                <div class="type-row"><span class="type-tag">Price L</span><span class="type-meta">20 / 700</span><p class="type-sample" style="font-size:20px;font-weight:700">₩22,400</p></div>
+            </div>
+
+            <h3 class="block-h3">Bilingual Pattern</h3>
+            <div class="bilingual-demo">
+                <p class="bi-en">BEST SELLER</p>
+                <p class="bi-ko">베스트셀러</p>
+            </div>
+        </section>
+
+        <!-- 04 Spacing -->
+        <section class="block" id="spacing">
+            <header class="block-head">
+                <span class="block-no">04</span>
+                <h2 class="block-title">Spacing Scale</h2>
+                <p class="block-sub">4px 기반의 8 스텝 시스템. 섹션은 80–120px의 여유로운 간격.</p>
+            </header>
+            <div class="spacing-list">
+                <div class="space-row"><span class="space-tag">space-1</span><span class="space-val">4</span><span class="space-bar" style="width:4px"></span></div>
+                <div class="space-row"><span class="space-tag">space-2</span><span class="space-val">8</span><span class="space-bar" style="width:8px"></span></div>
+                <div class="space-row"><span class="space-tag">space-3</span><span class="space-val">12</span><span class="space-bar" style="width:12px"></span></div>
+                <div class="space-row"><span class="space-tag">space-4</span><span class="space-val">16</span><span class="space-bar" style="width:16px"></span></div>
+                <div class="space-row"><span class="space-tag">space-6</span><span class="space-val">24</span><span class="space-bar" style="width:24px"></span></div>
+                <div class="space-row"><span class="space-tag">space-8</span><span class="space-val">32</span><span class="space-bar" style="width:32px"></span></div>
+                <div class="space-row"><span class="space-tag">space-12</span><span class="space-val">48</span><span class="space-bar" style="width:48px"></span></div>
+                <div class="space-row"><span class="space-tag">space-16</span><span class="space-val">64</span><span class="space-bar" style="width:64px"></span></div>
+                <div class="space-row"><span class="space-tag">space-20</span><span class="space-val">80</span><span class="space-bar" style="width:80px"></span></div>
+                <div class="space-row"><span class="space-tag">space-30</span><span class="space-val">120</span><span class="space-bar" style="width:120px"></span></div>
+            </div>
+        </section>
+
+        <!-- 05 Grid -->
+        <section class="block" id="grid">
+            <header class="block-head">
+                <span class="block-no">05</span>
+                <h2 class="block-title">Layout & Grid</h2>
+                <p class="block-sub">컨테이너 최대 1200px, 상품은 4열 그리드를 기본으로 합니다.</p>
+            </header>
+            <div class="grid-demo">
+                <div class="grid-info">
+                    <p><span>Container</span><strong>1200px</strong></p>
+                    <p><span>Padding</span><strong>20px</strong></p>
+                    <p><span>Gap</span><strong>24px</strong></p>
+                </div>
+                <div class="grid-bp">
+                    <div class="bp-row"><span class="bp-tag">≥ 1200</span><div class="bp-cols cols-4"><i></i><i></i><i></i><i></i></div></div>
+                    <div class="bp-row"><span class="bp-tag">768–1199</span><div class="bp-cols cols-3"><i></i><i></i><i></i></div></div>
+                    <div class="bp-row"><span class="bp-tag">480–767</span><div class="bp-cols cols-2"><i></i><i></i></div></div>
+                    <div class="bp-row"><span class="bp-tag">&lt; 480</span><div class="bp-cols cols-1"><i></i></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 Button -->
+        <section class="block" id="button">
+            <header class="block-head">
+                <span class="block-no">06</span>
+                <h2 class="block-title">Button</h2>
+                <p class="block-sub">직각에 가까운 라운드(0–4px), 그림자 없음, 다크 또는 강조색 배경.</p>
+            </header>
+            <div class="comp-row">
+                <div class="comp-cell">
+                    <button class="dg-btn dg-btn-primary">장바구니 담기</button>
+                    <p class="comp-label">Primary · #1A1A1A</p>
+                </div>
+                <div class="comp-cell">
+                    <button class="dg-btn dg-btn-accent">지금 구매하기</button>
+                    <p class="comp-label">Accent · #FF6A1F</p>
+                </div>
+                <div class="comp-cell">
+                    <button class="dg-btn dg-btn-secondary">전체보기</button>
+                    <p class="comp-label">Secondary · Outline</p>
+                </div>
+                <div class="comp-cell">
+                    <button class="dg-btn dg-btn-ghost">취소</button>
+                    <p class="comp-label">Ghost</p>
+                </div>
+                <div class="comp-cell">
+                    <button class="dg-btn dg-btn-pill">강아지</button>
+                    <p class="comp-label">Pill · Filter</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 07 Badge -->
+        <section class="block" id="badge">
+            <header class="block-head">
+                <span class="block-no">07</span>
+                <h2 class="block-title">Badge & Label</h2>
+                <p class="block-sub">영문 대문자, 11–12px / 700, 작은 라운드(2–4px).</p>
+            </header>
+            <div class="comp-row badge-row">
+                <span class="dg-badge dg-badge-new">NEW</span>
+                <span class="dg-badge dg-badge-sale">35%</span>
+                <span class="dg-badge dg-badge-vip">VIP</span>
+                <span class="dg-badge dg-badge-best">BEST</span>
+                <span class="dg-badge dg-badge-gold">PREMIUM</span>
+                <span class="dg-badge dg-badge-line">한정수량</span>
+            </div>
+        </section>
+
+        <!-- 08 Product Card -->
+        <section class="block" id="card">
+            <header class="block-head">
+                <span class="block-no">08</span>
+                <h2 class="block-title">Product Card</h2>
+                <p class="block-sub">3단 가격 구조(정상 → 할인 → VIP)가 핵심 패턴입니다.</p>
+            </header>
+            <div class="card-demo-grid">
+                <article class="dg-card">
+                    <div class="dg-card-img">
+                        <span class="dg-badge dg-badge-new">NEW</span>
+                        <button class="dg-wish" aria-label="찜">♡</button>
+                        <span class="dg-card-emoji">🥩</span>
+                    </div>
+                    <div class="dg-card-body">
+                        <p class="dg-card-en">BEST SELLER</p>
+                        <h3 class="dg-card-name">프리미엄 연어 사료 2kg</h3>
+                        <p class="dg-card-desc">100% 휴먼그레이드 원료</p>
+                        <div class="dg-price-list">
+                            <p class="dg-price-strike">₩32,000</p>
+                            <p class="dg-price-sale"><span>30%</span> ₩22,400</p>
+                            <p class="dg-price-vip">VIP ₩18,200</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dg-card">
+                    <div class="dg-card-img" style="background:#F8F4EE">
+                        <span class="dg-badge dg-badge-sale">SALE</span>
+                        <button class="dg-wish" aria-label="찜">♡</button>
+                        <span class="dg-card-emoji">🦴</span>
+                    </div>
+                    <div class="dg-card-body">
+                        <p class="dg-card-en">DENTAL CARE</p>
+                        <h3 class="dg-card-name">치석제거 덴탈껌 30개입</h3>
+                        <p class="dg-card-desc">매일의 구강 케어</p>
+                        <div class="dg-price-list">
+                            <p class="dg-price-strike">₩15,000</p>
+                            <p class="dg-price-sale"><span>15%</span> ₩12,900</p>
+                            <p class="dg-price-vip">VIP ₩10,400</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dg-card">
+                    <div class="dg-card-img">
+                        <span class="dg-badge dg-badge-vip">VIP ONLY</span>
+                        <button class="dg-wish" aria-label="찜">♡</button>
+                        <span class="dg-card-emoji">🏠</span>
+                    </div>
+                    <div class="dg-card-body">
+                        <p class="dg-card-en">HOME COLLECTION</p>
+                        <h3 class="dg-card-name">고급 원목 펫 하우스</h3>
+                        <p class="dg-card-desc">자연 친화적 원목 소재</p>
+                        <div class="dg-price-list">
+                            <p class="dg-price-strike">₩120,000</p>
+                            <p class="dg-price-sale"><span>25%</span> ₩89,000</p>
+                            <p class="dg-price-vip">VIP ₩72,000</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="anatomy">
+                <h3 class="block-h3">Card Anatomy</h3>
+                <ul class="anatomy-list">
+                    <li><span>01</span> 정사각 이미지 / 배경 흰색 또는 크림</li>
+                    <li><span>02</span> 배지(좌상단) · 찜(우상단)</li>
+                    <li><span>03</span> 영문 카테고리 라벨 (대문자, 12px)</li>
+                    <li><span>04</span> 상품명 (16–18px / 600)</li>
+                    <li><span>05</span> 가격 3단 (정상 취소선 → 할인 → VIP)</li>
+                    <li><span>06</span> 라운드 4px, 그림자 없음</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 09 Section -->
+        <section class="block" id="section">
+            <header class="block-head">
+                <span class="block-no">09</span>
+                <h2 class="block-title">Section Layout</h2>
+                <p class="block-sub">메인 페이지 섹션 순서와 비율을 표준화합니다.</p>
+            </header>
+            <ol class="section-list">
+                <li><span>01</span> 프로모션 바 (자동 슬라이드)</li>
+                <li><span>02</span> 헤더 GNB (Sticky)</li>
+                <li><span>03</span> 메인 비주얼 (히어로 슬라이드)</li>
+                <li><span>04</span> MOST LOVED (카테고리 진입)</li>
+                <li><span>05</span> BEST SELLER 그리드</li>
+                <li><span>06</span> NEW ARRIVAL 그리드</li>
+                <li><span>07</span> PETHROOM CURATION</li>
+                <li><span>08</span> 1004 PROJECT / Brand Story</li>
+                <li><span>09</span> 푸터</li>
+            </ol>
+        </section>
+
+        <!-- 10 Motion -->
+        <section class="block" id="motion">
+            <header class="block-head">
+                <span class="block-no">10</span>
+                <h2 class="block-title">Motion</h2>
+                <p class="block-sub">절제된 마이크로 인터랙션. 200ms 내외의 짧은 트랜지션.</p>
+            </header>
+            <div class="motion-grid">
+                <div class="motion-card"><p class="motion-key">Easing</p><p class="motion-val">cubic-bezier(0.2, 0, 0, 1)</p></div>
+                <div class="motion-card"><p class="motion-key">Duration</p><p class="motion-val">200ms</p></div>
+                <div class="motion-card"><p class="motion-key">Card Hover</p><p class="motion-val">translateY(-4px) + image zoom 1.03</p></div>
+                <div class="motion-card"><p class="motion-key">Button Hover</p><p class="motion-val">배경 톤 −10%</p></div>
+            </div>
+        </section>
+
+        <!-- 11 Do & Don't -->
+        <section class="block" id="do-dont">
+            <header class="block-head">
+                <span class="block-no">11</span>
+                <h2 class="block-title">Do & Don't</h2>
+                <p class="block-sub">디자인 적용 시 흔히 놓치는 포인트들.</p>
+            </header>
+            <div class="dodont-grid">
+                <div class="dodont do">
+                    <p class="dodont-tag">DO</p>
+                    <ul>
+                        <li>무채색 + 베이지를 베이스로 사용</li>
+                        <li>영문 헤드라인 위, 한글 부제 아래</li>
+                        <li>가격을 3단 구조로 표시</li>
+                        <li>실사 제품 이미지 사용</li>
+                        <li>섹션 간 여유로운 패딩(80–120px)</li>
+                    </ul>
+                </div>
+                <div class="dodont dont">
+                    <p class="dodont-tag">DON'T</p>
+                    <ul>
+                        <li>이모지를 메인 비주얼로 쓰지 않기</li>
+                        <li>16px 이상의 큰 라운드 피하기</li>
+                        <li>그림자 남용하지 않기</li>
+                        <li>강조색을 2가지 이상 동시 사용하지 않기</li>
+                        <li>화려한 그라데이션 배경 피하기</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CSS Variable -->
+        <section class="block" id="tokens">
+            <header class="block-head">
+                <span class="block-no">CSS</span>
+                <h2 class="block-title">Design Tokens</h2>
+                <p class="block-sub">바로 복사해 사용할 수 있는 CSS 변수 세트.</p>
+            </header>
+            <pre class="code-block"><code>:root {
+  /* Color */
+  --bg-base: #FFFFFF;
+  --bg-cream: #F8F4EE;
+  --ink-900: #1A1A1A;
+  --ink-600: #555555;
+  --ink-400: #999999;
+  --line:    #EDEDED;
+  --accent:  #FF6A1F;
+  --gold:    #C9A36A;
+  --sale:    #E63946;
+  --new:     #3CB371;
+
+  /* Typography */
+  --font-ko: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  --font-en: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Spacing */
+  --space-1: 4px;   --space-2: 8px;   --space-3: 12px;
+  --space-4: 16px;  --space-6: 24px;  --space-8: 32px;
+  --space-12: 48px; --space-16: 64px; --space-20: 80px;
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-pad: 20px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --duration: 200ms;
+}</code></pre>
+        </section>
+
+        <footer class="dg-footer">
+            <p>© 2026 PETHROOM Design Guide · Based on pethroom.com analysis</p>
+        </footer>
+    </main>
+</body>
+</html>
